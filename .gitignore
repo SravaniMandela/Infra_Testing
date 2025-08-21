@@ -1,0 +1,6 @@
+**/.terraform/
+
+# State files
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
